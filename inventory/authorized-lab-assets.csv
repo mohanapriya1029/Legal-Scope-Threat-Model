@@ -1,0 +1,5 @@
+Asset_ID,Asset_Name,IP_Address,Asset_Type,Owner,Operating_System,Service,Port,Trust_Zone,Data_Classification,Risk_Level,Authorization_Status,Testing_Restrictions
+A01,Kali-Linux,127.0.0.1,Security_Testing_Machine,Lab_Owner,Kali_Linux,Security_Tools,Local,Isolated_Lab,Internal,Medium,Authorized,Testing_Machine
+A02,OWASP-Juice-Shop,127.0.0.1,Intentionally_Vulnerable_Web_Application,Lab_Owner,Docker_Container,HTTP,3000,Isolated_Lab,Test_Data,High,Authorized,Localhost_Only
+A03,Docker-Engine,Local_Host,Docker_Runtime,Lab_Owner,Linux,Docker_Service,Local,Isolated_Lab,Internal,Medium,Authorized,Container_Management
+
